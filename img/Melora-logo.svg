@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 36" width="130" height="36">
+  <!-- Melora Compact Brand Icon -->
+  <g id="melora-icon">
+    <!-- Headphone Band -->
+    <path d="M 7 19 C 7 12.9 11.9 8 18 8 C 24.1 8 29 12.9 29 19"
+          fill="none"
+          stroke="#1ED760"
+          stroke-width="3"
+          stroke-linecap="round" />
+
+    <!-- Left Earcup -->
+    <rect x="5" y="15" width="4.5" height="13" rx="2.25" fill="#1ED760" />
+
+    <!-- Right Earcup -->
+    <rect x="26.5" y="15" width="4.5" height="13" rx="2.25" fill="#1ED760" />
+
+    <!-- Waveform Sound Bars ('M' Contour) -->
+    <rect x="10.75" y="18.5" width="1.8" height="6" rx="0.9" fill="#FFFFFF" />
+    <rect x="13.9" y="15.5" width="1.8" height="12" rx="0.9" fill="#FFFFFF" />
+    <rect x="17.1" y="17.5" width="1.8" height="8" rx="0.9" fill="#FFFFFF" />
+    <rect x="20.3" y="15.5" width="1.8" height="12" rx="0.9" fill="#FFFFFF" />
+    <rect x="23.45" y="18.5" width="1.8" height="6" rx="0.9" fill="#FFFFFF" />
+  </g>
+
+  <!-- Melora Wordmark -->
+  <g id="melora-wordmark">
+    <text x="39" y="24.5"
+          fill="#FFFFFF"
+          font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+          font-size="19"
+          font-weight="700"
+          letter-spacing="-0.4px">Melora</text>
+  </g>
+</svg>
